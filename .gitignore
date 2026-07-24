@@ -1,0 +1,4 @@
+node_modules/
+.smithers/node_modules/
+.smithers/executions/
+*.log
