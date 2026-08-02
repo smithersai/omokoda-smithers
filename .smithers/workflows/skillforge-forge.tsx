@@ -1,7 +1,7 @@
 // smithers-display-name: SkillForge Forge
 // smithers-description: Runs Omo-Koda2's SkillForge pipeline against a GitHub URL via the kernel's real /v1/act endpoint. If the audit gate flags the forge for human review, the run pauses on a real Smithers approval node (Gateway console / `smithers approve <run> --node approve`) instead of the old file-based review-ticket system -- and resumes exactly where it left off if the process crashes while waiting.
-/** @jsxImportSource smithers-orchestrator */
-import { createSmithers } from "smithers-orchestrator";
+/** @jsxImportSource smthrs */
+import { createSmithers } from "smthrs";
 import { z } from "zod/v4";
 
 const KERNEL_URL = process.env.OMOKODA_KERNEL_URL ?? "http://localhost:7777";

@@ -13,8 +13,8 @@
   "dependencies": {
     "react": "19.2.8",
     "react-dom": "19.2.8",
-    "smithers-orchestrator": "^0.30.0",
-    "@smithers-orchestrator/cli": "^0.30.0",
+    "smthrs": "^0.33.0",
+    "@smthrs/cli": "^0.33.0",
     "zod": "4.4.3",
     "@milkdown/crepe": "7.21.2",
     "mermaid": "11.16.0",
