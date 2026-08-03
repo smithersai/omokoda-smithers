@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "ancp": {
+      "command": "bun",
+      "args": ["./.smithers/native/mcp.ts"],
+      "env": {
+        "ANCP_ACTOR": "claude",
+        "ANCP_TIER": "write"
+      }
+    }
+  }
+}
